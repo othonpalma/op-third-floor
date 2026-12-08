@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OP//Third Floor Invitational//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:third-floor-20270130@othonpalma.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:The Third Floor Invitational - Othon turns 30
+LOCATION:Rancho San Luis\, Chihuahua\, MX
+GEO:29.7482441;-106.3593259
+DESCRIPTION:Arrival Saturday January 30 at 2 PM (Chihuahua local time).
+  Boots\, hat and poor judgment.
+END:VEVENT
+END:VCALENDAR
